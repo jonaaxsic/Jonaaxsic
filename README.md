@@ -1,6 +1,6 @@
 <h1 align="center">Hola, soy Jonathan Rodriguez</h1>
 <p align="center">
-<strong>Analista Programador • Ingeniero en Informática • Desarrollador de Software</strong>
+<strong>Analista Programador • Desarrollador Android • Desarrollador de Software</strong>
 </p>
 
 <p align="center">
